@@ -1,5 +1,6 @@
 ## User
 * [x] user001 - Add cookies to the user login
+  - [Merged](https://github.com/loerac/vaultDepot/pull/1) to main: [63b90ff](https://github.com/loerac/vaultDepot/commit/63b90ffffe707cb7c9c70b09bd2cd48ca4c07d05)
 * [ ] user002 - Validate and normalize data
 * [ ] user003 - Create key for vault
 
