@@ -1,5 +1,5 @@
 ## User
-* [ ] user001 - Add cookies to the user login
+* [x] user001 - Add cookies to the user login
 * [ ] user002 - Validate and normalize data
 * [ ] user003 - Create key for vault
 
