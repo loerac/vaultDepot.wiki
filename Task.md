@@ -10,7 +10,8 @@
 * [ ] vault002 - Return list of entries in vault
 
 ## Web UI
-* [ ] webui001 - Process error messages
+* [x] webui001 - Process error messages
+    - [Merged](https://github.com/loerac/vaultDepot/pull/3) to main: [2956883](https://github.com/loerac/vaultDepot/commit/2956883ac34b1aa03335dd2893b6fdbe42fde65a)
 * [ ] webui002 - Form to update the vault entry
 * [ ] webui003 - Search for entry
 
