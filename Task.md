@@ -3,11 +3,11 @@
   - [Merged](https://github.com/loerac/vaultDepot/pull/1) to main: [63b90ff](https://github.com/loerac/vaultDepot/commit/63b90ffffe707cb7c9c70b09bd2cd48ca4c07d05)
 * [x] user002 - Validate and normalize data
   - [Merged](https://github.com/loerac/vaultDepot/pull/2) to main: [5131256](https://github.com/loerac/vaultDepot/commit/5131256648d6768ca73b13c072d474389199d926)
-* [ ] user003 - Create key for vault
 
 ## Vault
-* [ ] vault001 - Unlock vault with given key
-* [ ] vault002 - Return list of entries in vault
+* [ ] vault001 - Create key for vault
+* [ ] vault002 - Unlock vault with given key
+* [ ] vault003 - Return list of entries in vault
 
 ## Web UI
 * [x] webui001 - Process error messages
