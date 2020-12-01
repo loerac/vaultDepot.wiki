@@ -7,8 +7,10 @@
 ## Vault
 * [x] vault001 - Create key for vault
   - [Merged](https://github.com/loerac/vaultDepot/pull/4) to main: [34abfb7](https://github.com/loerac/vaultDepot/commit/34abfb7b048f84da78aafeefa79d5cb8c13671df)
-* [ ] vault002 - Unlock vault with given key
-* [ ] vault003 - Return list of entries in vault
+* [x] vault002 - Unlock vault with given key
+  - [Merged](https://github.com/loerac/vaultDepot/pull/4) to main: [34abfb7](https://github.com/loerac/vaultDepot/commit/34abfb7b048f84da78aafeefa79d5cb8c13671df)
+* [x] vault003 - Return list of entries in vault
+  - [Merged](https://github.com/loerac/vaultDepot/pull/4) to main: [34abfb7](https://github.com/loerac/vaultDepot/commit/34abfb7b048f84da78aafeefa79d5cb8c13671df)
 
 ## Web UI
 * [x] webui001 - Process error messages
@@ -18,4 +20,5 @@
 
 ## Service
 * [ ] main001 - Create configuration file
-* [ ] main002 - Fix TODO, only have one initialization of controller
+* [x] main002 - Fix TODO, only have one initialization of controller
+  - [Merged](https://github.com/loerac/vaultDepot/pull/4) to main: [34abfb7](https://github.com/loerac/vaultDepot/commit/34abfb7b048f84da78aafeefa79d5cb8c13671df)
