@@ -5,7 +5,8 @@
   - [Merged](https://github.com/loerac/vaultDepot/pull/2) to main: [5131256](https://github.com/loerac/vaultDepot/commit/5131256648d6768ca73b13c072d474389199d926)
 
 ## Vault
-* [ ] vault001 - Create key for vault
+* [x] vault001 - Create key for vault
+  - [Merged](https://github.com/loerac/vaultDepot/pull/4) to main: [34abfb7](https://github.com/loerac/vaultDepot/commit/34abfb7b048f84da78aafeefa79d5cb8c13671df)
 * [ ] vault002 - Unlock vault with given key
 * [ ] vault003 - Return list of entries in vault
 
